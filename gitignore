@@ -1,0 +1,79 @@
+# ---------- Secrets (never commit these) ----------
+secrets.h
+config_local.h
+.env
+.env.*
+*.pem
+*.key
+
+# ---------- Arduino IDE / arduino-cli build output ----------
+build/
+*.elf
+*.bin
+*.hex
+*.map
+*.eep
+*.lst
+*.o
+*.a
+*.d
+*.partitions.bin
+*.bootloader.bin
+
+# ---------- PlatformIO ----------
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/.browse.c_cpp.db*
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch/
+
+# ---------- Editors and IDEs ----------
+.vscode/
+.idea/
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# ---------- Dashboard (Python) ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+dist/
+
+# ---------- Dashboard (Node / web) ----------
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.next/
+.cache/
+
+# ---------- Logs and temporary files ----------
+*.log
+*.tmp
+*.bak
+serial_log*.txt
+
+# ---------- KiCad (PCB design) ----------
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+*.000
+
+# ---------- Office lock files ----------
+~$*
+.~lock.*#
+
+# ---------- OS files ----------
+.DS_Store
+Thumbs.db
+desktop.ini
